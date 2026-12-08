@@ -5,11 +5,10 @@ export function renderNavigation() {
   navContainer.innerHTML = `
     <header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300" id="main-header">
       <div class="max-w-7xl mx-auto px-6 lg:px-12 py-5">
-        <div class="flex items-center justify-between backdrop-blur-md bg-ivory/80 rounded-full px-6 py-3 border border-stone/20 shadow-sm">
+        <div class="flex items-center justify-between backdrop-blur-md bg-ivory/80 px-6 py-3">
           
           <!-- Logo -->
           <a href="#" class="flex items-center gap-2 group">
-            <span class="w-3.5 h-3.5 rounded-full bg-brown group-hover:scale-125 transition-transform duration-300"></span>
             <span class="font-display font-bold text-xl tracking-tight text-ink uppercase">NEXTBYTE</span>
           </a>
 
