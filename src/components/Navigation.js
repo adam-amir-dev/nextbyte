@@ -4,8 +4,8 @@ export function renderNavigation() {
 
   navContainer.innerHTML = `
     <header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300" id="main-header">
-      <div class="max-w-7xl mx-auto px-6 lg:px-12 py-5">
-        <div class="flex items-center justify-between backdrop-blur-md bg-ivory/80 px-6 py-3">
+      <div class="max-w-full bg-white/80 mx-auto px-6 lg:px-12 py-2 backdrop-blur-md">
+        <div class="flex items-center justify-between px-6 py-1">
           
           <!-- Logo -->
           <a href="#" class="flex items-center gap-2 group">
@@ -22,13 +22,23 @@ export function renderNavigation() {
           </nav>
 
           <!-- Desktop CTA -->
-          <div class="hidden md:flex items-center gap-4">
-            <a href="#contact" class="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-ink text-ivory text-sm font-medium hover:bg-brown transition-colors duration-300">
-              Let’s Talk
-              <svg class="w-4 h-4 ml-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
-              </svg>
-            </a>
+          <div class="flex flex-wrap items-center gap-4">
+            <div class="hidden md:flex items-center gap-4">
+              <a href="#contact" class="inline-flex items-center justify-center px-5 py-1.5 rounded-full border border-ink/30 bg-white text-ink text-sm font-medium hover:bg-black hover:text-white transition-colors duration-500">
+                Solutions
+                <svg class="w-4 h-4 ml-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                </svg>
+              </a>
+            </div>
+            <div class="hidden md:flex items-center gap-4">
+              <a href="#contact" class="inline-flex items-center justify-center px-5 py-1.5 rounded-full border bg-ink text-ivory text-sm font-medium hover:bg-white hover:text-black hover:border-black transition-colors duration-300">
+                Let’s Talk
+                <svg class="w-4 h-4 ml-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                </svg>
+              </a>
+            </div>
           </div>
 
           <!-- Mobile Menu Button -->
