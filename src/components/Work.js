@@ -3,168 +3,92 @@ export function renderWork() {
   if (!mainContent) return;
 
   const workSection = document.createElement('section');
-  workSection.id = 'work';
-  workSection.className = 'py-24 md:py-36 bg-ivory border-t border-stone/20 relative overflow-hidden';
-
-  const projects = [
-    {
-      id: '01',
-      name: 'St. Augustine International Academy',
-      category: 'EDUCATION',
-      tagline: 'Complete School Portal & Academic Management Engine',
-      description: 'A comprehensive digital ecosystem built for a premier academic institution. Features real-time grade processing, automated parent notifications, examination scheduling, and digital admissions.',
-      services: ['UX/UI Strategy', 'Web Portal Development', 'Result Engine', 'DB Architecture'],
-      tech: ['Tailwind CSS', 'Node.js', 'PostgreSQL', 'WebSockets'],
-      metrics: { primary: '10k+', label: 'Active Students & Parents' },
-      visualVariant: 'emerald'
-    },
-    {
-      id: '02',
-      name: 'Apex Operations Hub',
-      category: 'WEB APP',
-      tagline: 'Enterprise Management & Analytics Dashboard',
-      description: 'Custom business management software designed for multi-branch operations. Solves data fragmentation by consolidating inventory control, billing, customer CRM, and performance metrics into a single real-time dashboard.',
-      services: ['Product Strategy', 'Custom Web Application', 'API Integration', 'Data Visualization'],
-      tech: ['React', 'TypeScript', 'Tailwind CSS', 'GraphQL'],
-      metrics: { primary: '45%', label: 'Efficiency Gain' },
-      visualVariant: 'amber'
-    },
-    {
-      id: '03',
-      name: 'Vanguard Global Advisory',
-      category: 'CORPORATE',
-      tagline: 'High-Conversion Institutional Corporate Website',
-      description: 'An editorial, high-performance corporate platform crafted for an international consulting firm. Focuses on clear brand positioning, fast global response times, and optimized lead conversion pipelines.',
-      services: ['Brand Strategy', 'Corporate Website', 'SEO Architecture', 'Performance Optimization'],
-      tech: ['Vite', 'Vanilla JS', 'Tailwind CSS', 'Headless CMS'],
-      metrics: { primary: '99/100', label: 'Lighthouse Score' },
-      visualVariant: 'blue'
-    }
-  ];
+  workSection.id = 'for-doctors';
+  workSection.className = 'py-16 md:py-24 px-4 sm:px-6 bg-white text-slate-900 relative overflow-hidden';
 
   workSection.innerHTML = `
-    <div class="max-w-7xl mx-auto px-6 lg:px-12 relative z-10">
-      
-      <!-- Section Header -->
-      <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 lg:mb-24 gap-6">
-        <div>
-          <div class="flex items-center gap-3 mb-4">
-            <span class="w-8 h-[1px] bg-brown"></span>
-            <span class="text-xs font-mono uppercase tracking-widest text-brown font-semibold">06 / Portfolio</span>
-          </div>
-          <h2 class="font-display text-3xl sm:text-5xl lg:text-6xl font-bold text-ink leading-tight">
-            Some things <br />
-            <span class="text-brown italic font-normal">we’ve been building.</span>
-          </h2>
+    <div class="mx-auto w-full max-w-5xl">
+      <!-- Eyebrow Pill & Heading -->
+      <div class="text-center mb-12">
+
+        <h2 class="mt-4 text-3xl sm:text-4xl font-semibold tracking-tight text-slate-900 leading-tight">
+          The NextByte Approach
+        </h2>
+
+        <div class="mt-1 inline-flex items-center justify-center gap-2.5 text-3xl sm:text-4xl font-semibold tracking-tight text-slate-900 leading-tight">
+          <span>From Business Challenges</span>
+          <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#eef6b8] text-[#4d6b18] shrink-0" aria-hidden="true">
+            <!-- Clipboard / Process icon -->
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 7h6m-6 4h4" />
+            </svg>
+          </span>
+          <span>to Digital Solutions.</span>
         </div>
-        <p class="text-ink/75 max-w-md text-base sm:text-lg font-sans">
-          A look into how we solve complex problems through strategy, design, and tailored engineering.
-        </p>
       </div>
 
-      <!-- Projects Showcase Stack -->
-      <div class="space-y-20 lg:space-y-32">
-        ${projects.map((project, index) => {
-          const isEven = index % 2 === 1;
-          return `
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
-              
-              <!-- Project Details Column -->
-              <div class="lg:col-span-6 ${isEven ? 'lg:order-2' : 'lg:order-1'} space-y-6">
-                
-                <div class="flex items-center gap-4 border-b border-stone/20 pb-4">
-                  <span class="font-mono text-xl font-bold text-brown">${project.id}</span>
-                  <span class="px-3 py-1 rounded-full bg-sand/40 text-ink text-xs font-mono font-bold tracking-wider">
-                    ${project.category}
-                  </span>
-                </div>
+      <!-- 3-Step Process Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Step 01 -->
+        <article class="bg-[#f6f7fb] rounded-2xl p-6 sm:p-7 flex flex-col items-center text-center">
+          <span class="self-start text-xs font-semibold text-slate-500">01</span>
 
-                <div>
-                  <h3 class="font-display text-3xl sm:text-4xl font-bold text-ink leading-snug">
-                    ${project.name}
-                  </h3>
-                  <p class="text-brown font-display text-lg font-medium mt-1">
-                    ${project.tagline}
-                  </p>
-                </div>
+          <div class="mt-3 mb-6 w-36 h-36 rounded-full border border-slate-200/80 p-1.5 bg-white/60 flex items-center justify-center">
+            <img
+              src="https://images.unsplash.com/photo-1581579438747-1dc8d17bbce4?auto=format&fit=crop&w=320&q=80"
+              alt="Patient registering on mobile phone"
+              class="w-full h-full rounded-full object-cover object-center"
+            />
+          </div>
 
-                <p class="text-ink/80 text-base leading-relaxed font-sans">
-                  ${project.description}
-                </p>
+          <h3 class="text-base font-semibold text-slate-900 leading-snug">
+            Registration<br />of clients
+          </h3>
+          <p class="mt-2.5 text-xs text-slate-500 leading-relaxed max-w-[220px]">
+            Making business operations simpler and more efficient through thoughtful digital solutions.
+          </p>
+        </article>
 
-                <!-- Services Provided -->
-                <div class="pt-2">
-                  <p class="text-xs font-mono uppercase tracking-widest text-brown font-semibold mb-3">Services Delivered</p>
-                  <div class="flex flex-wrap gap-2">
-                    ${project.services.map(s => `
-                      <span class="px-3 py-1 rounded-full bg-ivory border border-stone/30 text-ink text-xs font-medium">
-                        ${s}
-                      </span>
-                    `).join('')}
-                  </div>
-                </div>
+        <!-- Step 02 -->
+        <article class="bg-[#f6f7fb] rounded-2xl p-6 sm:p-7 flex flex-col items-center text-center">
+          <span class="self-start text-xs font-semibold text-slate-500">02</span>
 
-                <!-- Technologies Used -->
-                <div class="pt-2">
-                  <p class="text-xs font-mono uppercase tracking-widest text-brown font-semibold mb-3">Tech Stack</p>
-                  <div class="flex flex-wrap gap-2">
-                    ${project.tech.map(t => `
-                      <span class="px-3 py-1 rounded-full bg-sand/20 text-brown border border-stone/20 text-xs font-mono">
-                        ${t}
-                      </span>
-                    `).join('')}
-                  </div>
-                </div>
+          <div class="mt-3 mb-6 w-36 h-36 rounded-full border border-slate-200/80 p-1.5 bg-white/60 flex items-center justify-center">
+            <img
+              src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=320&q=80"
+              alt="Medical personnel smiling"
+              class="w-full h-full rounded-full object-cover object-top"
+            />
+          </div>
 
-              </div>
+          <h3 class="text-base font-semibold text-slate-900 leading-snug">
+            Business<br />Process Automation
+          </h3>
+          <p class="mt-2.5 text-xs text-slate-500 leading-relaxed max-w-[220px]">
+            Simplifying repetitive tasks and streamlining everyday business operations.
+          </p>
+        </article>
 
-              <!-- Project Preview Card (Visual Column) -->
-              <div class="lg:col-span-6 ${isEven ? 'lg:order-1' : 'lg:order-2'}">
-                <div class="group relative rounded-3xl bg-ink p-8 sm:p-10 text-ivory border border-stone/30 shadow-xl overflow-hidden hover:border-brown/50 transition-all duration-300">
-                  
-                  <!-- Subtle Background Ambient -->
-                  <div class="absolute -bottom-16 -right-16 w-64 h-64 bg-brown/20 rounded-full blur-3xl pointer-events-none"></div>
+        <!-- Step 03 -->
+        <article class="bg-[#f6f7fb] rounded-2xl p-6 sm:p-7 flex flex-col items-center text-center">
+          <span class="self-start text-xs font-semibold text-slate-500">03</span>
 
-                  <!-- Mock UI Shell Header -->
-                  <div class="flex items-center justify-between pb-6 border-b border-stone/30">
-                    <div class="flex items-center gap-2">
-                      <span class="w-3 h-3 rounded-full bg-stone/40"></span>
-                      <span class="w-3 h-3 rounded-full bg-stone/40"></span>
-                      <span class="w-3 h-3 rounded-full bg-stone/40"></span>
-                    </div>
-                    <span class="text-xs font-mono text-sand tracking-widest uppercase">DEMO PREVIEW</span>
-                  </div>
+          <div class="mt-3 mb-6 w-36 h-36 rounded-full border border-slate-200/80 p-1.5 bg-white/60 flex items-center justify-center">
+            <img
+              src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=320&q=80"
+              alt="Online medical consultation on laptop"
+              class="w-full h-full rounded-full object-cover object-center"
+            />
+          </div>
 
-                  <!-- Mock Canvas Body -->
-                  <div class="py-12 space-y-6">
-                    <div class="inline-block px-3 py-1 rounded bg-stone/20 text-sand text-xs font-mono">
-                      // System Architecture Verified
-                    </div>
-                    
-                    <h4 class="font-display text-2xl font-bold text-ivory leading-tight">
-                      ${project.name}
-                    </h4>
-
-                    <!-- Impact Metric pill inside visual card -->
-                    <div class="pt-4 border-t border-stone/20 flex items-center justify-between">
-                      <div>
-                        <p class="font-display text-3xl font-bold text-sand">${project.metrics.primary}</p>
-                        <p class="text-xs text-stone uppercase tracking-wider">${project.metrics.label}</p>
-                      </div>
-                      <span class="w-10 h-10 rounded-full bg-brown flex items-center justify-center text-ivory group-hover:scale-110 transition-transform duration-300">
-                        ➔
-                      </span>
-                    </div>
-                  </div>
-
-                </div>
-              </div>
-
-            </div>
-          `;
-        }).join('')}
+          <h3 class="text-base font-semibold text-slate-900 leading-snug">
+            Digital<br />Process Automation
+          </h3>
+          <p class="mt-2.5 text-xs text-slate-500 leading-relaxed max-w-[220px]">
+            Helping businesses work smarter with solutions built around their needs.
+          </p>
+        </article>
       </div>
-
     </div>
   `;
 

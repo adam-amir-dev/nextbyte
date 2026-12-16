@@ -3,11 +3,8 @@ import { renderHero } from './components/Hero.js';
 import { renderBrandIntro } from './components/BrandIntro.js';
 import { renderServices } from './components/Services.js';
 import { renderSolutions } from './components/Solutions.js';
+import { renderContactSection } from './components/Contact.js';
 import { renderWork } from './components/Work.js';
-import { renderApproach } from './components/Approach.js';
-import { renderWhyUs } from './components/WhyUs.js';
-import { renderAbout } from './components/About.js';
-import { renderContact } from './components/Contact.js';
 import { renderFooter } from './components/Footer.js';
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -29,17 +26,8 @@ document.addEventListener('DOMContentLoaded', () => {
   // Section 06: Selected Work & Demonstration Projects
   renderWork();
 
-  // Section 07: Our 6-Stage Approach & Process
-  renderApproach();
-
-  // Section 08: Why NextByte Differentiators (Dark Accent Section)
-  renderWhyUs();
-
-  // Section 09: About & Agency Identity
-  renderAbout();
-
-  // Section 10: Interactive Contact Brief Intake
-  renderContact();
+  // Section 10: interactive Contact Brief Intake
+  renderContactSection();
 
   // Section 11: Footer & Closing Statement
   renderFooter();
