@@ -11,11 +11,11 @@ export function renderWork() {
       <!-- Eyebrow Pill & Heading -->
       <div class="text-center mb-12">
 
-        <h2 class="mt-4 text-3xl sm:text-4xl font-semibold tracking-tight text-slate-900 leading-tight">
-          The NextByte Approach
+        <h2 class="mt-4 text-2xl sm:text-3xl font-semibold tracking-tight text-slate-900 leading-tight">
+          The NextByte Approach:
         </h2>
 
-        <div class="mt-1 inline-flex items-center justify-center gap-2.5 text-3xl sm:text-4xl font-semibold tracking-tight text-slate-900 leading-tight">
+        <div class="mt-1 inline-flex items-center justify-center gap-2.5 text-2xl sm:text-3xl max-sm:flex-col font-semibold tracking-tight text-slate-900 leading-tight">
           <span>From Business Challenges</span>
           <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#eef6b8] text-[#4d6b18] shrink-0" aria-hidden="true">
             <!-- Clipboard / Process icon -->

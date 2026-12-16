@@ -23,6 +23,7 @@ export function renderHero() {
         <div class="mt-2 flex items-center justify-center">
           <button
             type="button"
+            id="contact-button"
             class="cursor-pointer rounded-full bg-black px-8 py-3.5 text-sm sm:text-base font-medium text-white shadow-sm transition duration-200 hover:bg-slate-800 active:scale-[0.98]"
           >
             Contact
@@ -44,4 +45,12 @@ export function renderHero() {
   `;
 
   mainContent.appendChild(heroSection);
+
+  
+  document.getElementById('contact-button')?.addEventListener('click', () =>{
+    document.querySelector('#waitlist').scrollIntoView({
+      behavior: "smooth"
+    })
+  });
+
 }

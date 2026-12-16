@@ -8,14 +8,13 @@ export function renderSolutions() {
 
   solutionsSection.innerHTML = `
     <div class="mx-auto w-full max-w-5xl">
-      <!-- Eyebrow Pill & Heading -->
       <div class="text-center mb-10">
 
-        <h2 class="mt-4 text-3xl sm:text-4xl font-semibold tracking-tight text-slate-900 leading-tight">
-          From Ideas to Execution
+        <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight text-slate-900 leading-snug">
+          From idea to Execution
         </h2>
 
-        <div class="mt-1 inline-flex items-center justify-center gap-2 text-3xl sm:text-4xl font-semibold tracking-tight text-slate-900 leading-tight">
+        <div class="mt-1 inline-flex items-center justify-center max-sm:flex-col gap-2 text-2xl sm:text-3xl font-semibold tracking-tight text-slate-900 leading-snug">
           <span>We Build</span>
           <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-[#eef2f6] text-slate-700 shrink-0" aria-hidden="true">
             <!-- Message / Consultation icon -->
@@ -23,7 +22,7 @@ export function renderSolutions() {
               <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5" />
             </svg>
           </span>
-          <span>What Your Business Needs.</span>
+          <span>Your Business Needs.</span>
         </div>
       </div>
 

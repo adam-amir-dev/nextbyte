@@ -51,9 +51,9 @@ export function renderNavigation() {
       </div>
 
       <!-- Mobile Dropdown Menu -->
-      <div id="mobile-menu" class="hidden md:hidden fixed inset-x-0 top-[84px] p-6 bg-ivory border-b border-stone/20 shadow-xl transition-all duration-300">
+      <div id="mobile-menu" class="hidden md:hidden fixed inset-x-0 top-[84px] p-6 bg-[#f5f6f8] border-b border-stone/20 shadow-xl transition-all duration-300">
         <nav class="flex flex-col gap-4 text-lg font-display font-medium text-ink">
-          <a href="#services" class="mobile-nav-link py-2 border-b border-stone/10">Services</a>
+          <a href="#grow-practice" class="mobile-nav-link py-2 border-b border-stone/10">Services</a>
           <a href="#solutions" class="mobile-nav-link py-2 border-b border-stone/10">Solutions</a>
           <a href="#work" class="mobile-nav-link py-2 border-b border-stone/10">Work</a>
           <a href="#about" class="mobile-nav-link py-2 border-b border-stone/10">About</a>
